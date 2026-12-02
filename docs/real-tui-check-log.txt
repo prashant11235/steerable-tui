@@ -1,0 +1,29 @@
+first tool call visible after 1.2s
+input focused while agent busy (tools): True
+queue indicator right after the steer: ''
+turn finished 3.4s after the task was sent
+steer shown as landed: True
+status bar: '● idle  │  model /tmp/llm/qwen15.gguf  │  26.5 tok/s  │  cache 456 reused / 31 new  │  ctx 487/8.2k  │  ? help'
+--- main pane ---
+Type a task and press Enter. While the agent works, Enter steers it, Esc 
+interrupts, /now redirects, /queue adds a follow-up. ? for help.
+workdir: /tmp/steertui-tui-nqr6etd_   tools: list_dir, read_file
+you: List the files in the project, then read README.txt and summarise it.
+  > list_dir({"path": "."})
+  > read_file({"path": "README.txt"})
+you (steer): Also read todo.txt and list its items.
+  > read_file({"path": "todo.txt"})
+assistant: The `todo.txt` file contains the following items:
+
+1. Add a `--name` flag.
+2. Write tests.
+--- tool panel ---
+> list_dir({"path": "."})
+  README.txt
+  app.py
+  todo.txt
+> read_file({"path": "README.txt"})
+  Demo project. The app prints a greeting. See todo.txt.
+> read_file({"path": "todo.txt"})
+  1. Add a --name flag.
+  2. Write tests.

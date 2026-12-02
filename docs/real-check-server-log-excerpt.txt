@@ -1,0 +1,4 @@
+0.56.035.629 W srv          stop: cancel task, id_task = 454
+0.56.068.719 I slot      release: id  0 | task 454 | stop processing: n_tokens = 337, truncated = 0
+0.57.120.552 W srv          stop: cancel task, id_task = 491
+0.57.150.180 I slot      release: id  0 | task 491 | stop processing: n_tokens = 335, truncated = 0
